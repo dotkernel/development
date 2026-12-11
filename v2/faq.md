@@ -86,7 +86,7 @@ Execute the following command:
 sudo dnf module switch-to php:remi-{major}.{minor} -y
 ```
 
-where `{major}.{minor}` is one of the supported PHP versions: `8.5`, `8.4`, `8.3`, `8.2` and `8.1`.
+where `{major}.{minor}` is one of the supported PHP versions: `8.6`, `8.5`, `8.4`, `8.3`, `8.2` and `8.1`.
 
 Additionally, our setup includes predefined aliases for executing the above command.
 The aliases are the following:
@@ -96,6 +96,7 @@ The aliases are the following:
 * `php83`: switch to PHP 8.3
 * `php84`: switch to PHP 8.4
 * `php85`: switch to PHP 8.5
+* `php86`: switch to PHP 8.6
 
 After switching to a different PHP version, test with the following command:
 
@@ -127,6 +128,7 @@ where `{major}` is the Node.js version you want to switch to.
 Additionally, our setup includes predefined aliases for the above commands.
 The aliases are the following:
 
+* `node26`: switch to Node.js 26
 * `node24`: switch to Node.js 24
 * `node22`: switch to Node.js 22
 * `node20`: switch to Node.js 20

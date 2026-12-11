@@ -594,6 +594,50 @@ Do not replace the whole file, as it may contain your own customizations.</p>
 It overwrites <code>~/.bash_profile</code> without making a backup, so any aliases you added yourself would be lost.</p>
 </blockquote>
 <h2 id="changes">Changes</h2>
+<h3 id="php-86-and-nodejs-26-aliases">PHP 8.6 and Node.js 26 aliases</h3>
+<p>The <code>php86</code> and <code>node26</code> aliases are now available.
+The default versions do not change: PHP 8.5 and Node.js 24.
+To add the new aliases to an existing installation:</p>
+<ol>
+<li>
+<p>Go to your clone of the repository and pull the latest changes:</p>
+<pre class="highlight"><code class="language-shell">cd ~/development
+git pull</code></pre>
+</li>
+<li>
+<p>Open <code>~/.bash_profile</code>:</p>
+<pre class="highlight"><code class="language-shell">nano ~/.bash_profile</code></pre>
+</li>
+<li>
+<p>Add the following lines:</p>
+<pre class="highlight"><code class="language-shell">alias php86="sudo dnf module switch-to php:remi-8.6 -y"
+alias node26="sudo dnf remove nodejs -y &amp;&amp; curl -fsSL https://rpm.nodesource.com/setup_26.x | sudo bash - &amp;&amp; sudo dnf install nodejs -y"</code></pre>
+</li>
+<li>
+<p>Save the file, then log out and log back in.</p>
+</li>
+<li>
+<p>To switch to PHP 8.6, run the alias:</p>
+<pre class="highlight"><code class="language-shell">php86</code></pre>
+</li>
+<li>
+<p>Check the installed PHP version:</p>
+<pre class="highlight"><code class="language-shell">php -v</code></pre>
+<p>The first line of the output should look similar to the below:</p>
+<pre class="highlight"><code class="language-terminaloutput">PHP 8.6.0 (cli)</code></pre>
+</li>
+<li>
+<p>To switch to Node.js 26, run the alias:</p>
+<pre class="highlight"><code class="language-shell">node26</code></pre>
+</li>
+<li>
+<p>Check the installed Node.js version:</p>
+<pre class="highlight"><code class="language-shell">node -v</code></pre>
+<p>The output should look similar to the below:</p>
+<pre class="highlight"><code class="language-terminaloutput">v26.14.0</code></pre>
+</li>
+</ol>
+<p>For more on switching between versions, see the FAQ for <a href="../faq/#how-do-i-switch-to-a-different-version-of-php">PHP</a> and <a href="../faq/#how-do-i-switch-to-a-different-version-of-nodejs">Node.js</a>.</p>
 <h3 id="nodejs-24-by-default">Node.js 24 by default</h3>
 <p>Node.js 24 is now the default version, and the <code>node24</code> alias is available.
 To upgrade an existing installation:</p>
