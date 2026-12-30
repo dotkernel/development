@@ -27,7 +27,7 @@ The pinned versions live in `wsl/roles/php/tasks/main.yml`, `wsl/roles/mariadb/t
 
 ## Quick start
 
-The full step-by-step guide is at <https://docs.dotkernel.org/development/v2/>; the outline is below.
+The full step-by-step guide is at <https://docs.dotkernel.org/development/>; the outline is below.
 
 1. **Check the requirements** — in Windows Terminal, confirm WSL 2 is available with `wsl -v`.
    See [System Requirements](https://docs.dotkernel.org/development/v2/setup/system-requirements/).
@@ -84,7 +84,7 @@ Two versions of this guide are maintained:
 
 ## Resources
 
-- [Full documentation](https://docs.dotkernel.org/development/v2/)
+- [Full documentation](https://docs.dotkernel.org/development/)
 - [Landing page](https://www.dotkernel.com/wsl2/)
 - [FAQ](https://docs.dotkernel.org/development/v2/faq/)
 - [Contact the Dotkernel team](https://www.dotkernel.com/contact/)
